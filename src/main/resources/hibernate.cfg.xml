@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE hibernate-configuration PUBLIC
+        "-//Hibernate/Hibernate Configuration DTD 3.0//EN"
+        "http://www.hibernate.org/dtd/hibernate-configuration-3.0.dtd">
+
+<hibernate-configuration>
+    <session-factory>
+        <!-- Conexão com PostgreSQL -->
+        <property name="hibernate.connection.driver_class">org.postgresql.Driver</property>
+        <property name="hibernate.connection.url">jdbc:postgresql://bd.cu8drf79yxra.us-east-1.rds.amazonaws.com/AtividadeBD</property>
+        <property name="hibernate.connection.username">professor</property>
+        <property name="hibernate.connection.password">professor</property>
+        <property name="hibernate.default_schema">app2</property>
+        <!-- Dialeto do PostgreSQL -->
+        <property name="hibernate.dialect">org.hibernate.dialect.PostgreSQLDialect</property>
+
+        <!-- Mostrar SQL no console -->
+        <property name="show_sql">false</property>
+
+        <!-- Atualizar schema automaticamente -->
+        <property name="hibernate.hbm2ddl.auto">update</property>
+
+        <!-- Pacote das suas entidades -->
+        <!-- Não obrigatório se você mapear as classes manualmente -->
+        <!-- <mapping package="com.seuprojeto.model"/> -->
+    </session-factory>
+</hibernate-configuration>
